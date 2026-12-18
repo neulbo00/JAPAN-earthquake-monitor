@@ -1911,7 +1911,7 @@ async function handleQuakeData(data){
         localStorage.setItem('HISTORICAL_M7', JSON.stringify(HISTORICAL_M7));
       } catch (e) { console.error(e); }
       // 화면 갱신
-      drawHistoricalM7();
+      drawHistorical();
     }
   }
   // 원전 거리 표시 — 진도5↑ 독립 조건 (isAlert 여부 무관, 최신 지진일 때만)
